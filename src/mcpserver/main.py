@@ -1,7 +1,7 @@
-from mcpserver.deployment import crewai_mcp
+from mcpserver.deployment import mcp
 
 def main_call():
-    crewai_mcp.run(transport="stdio")
+    mcp.run(transport="stdio")
 
 if __name__ == "__main__":
     main_call()
